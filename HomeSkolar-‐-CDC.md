@@ -4,15 +4,15 @@ L'association HomeSkolar a pour but de mettre en relation des élèves en diffic
 
 ## Spécifications fonctionnelles
 Le site web aura deux types d'utilisateurs différents : les élèves et les bénévoles. Le site web doit permettre de mettre en place 4 fonctions principales : 
-* L'authentification  
+*** L'authentification  **
 Les utilisateurs doivent pouvoir créer un compte en tant qu'élève ou tuteur. 
 Ils doivent pouvoir changer leur mot de passe et leurs informations personnelles.
 
-* La communication  
+*** La communication  **
 Une plateforme d'échange doit être créer pour permettre la communication entre élève et tuteur. Chaque utilisateur peut envoyer recevoir et archiver des messages. Chaque nouveau message doit être notifié à l'utilisateur. Les messages importants doivent pouvoir être épinglés.
-* Calendrier  
+*** Calendrier  **
 Chaque utilisateur doit avoir accès à un calendrier où les rendez-vous entre élève et tuteur peuvent être planifiés.
-* Correspondance  
+*** Correspondance ** 
 Le site web doit permettre de stocker une liste de tâche à effectuer par l'élève choisie en amont par son tuteur. Cette liste de tâche doit être notifié à l'élève.
  Élèves comme tuteur doivent pouvoir ajouter eux mêmes des tâches ou notes pour mémo.
 
