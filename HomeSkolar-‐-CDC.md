@@ -17,7 +17,10 @@ Le site web doit permettre de stocker une liste de tâche à effectuer par l'él
 Élèves comme tuteur doivent pouvoir ajouter eux mêmes des tâches ou notes pour mémo.
 
 ##Spécifications techniques
-Présentez les technologies utilisées et comment la technique répond aux besoins du client. Focalisez-vous sur les parties front-end et back-end, mais pas besoin de spécifier un hébergeur ou un outil de déploiement. 
+
+Le site sera réalisé à l'aide du Framework Django.
+
+
 
 Pour chaque technologie, précisez la raison pour laquelle vous l’avez choisie (plutôt qu’une autre) et son rôle pour le projet.
 
