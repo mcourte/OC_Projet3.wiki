@@ -32,7 +32,7 @@ Ce framework, en libre-accès est très complet et facilite le codage
 
 * <b>Front-end </b>  
 Pour générer les pages HTMLdu site de HomeSkolar, nous utiliserons <u>Django Templates</u>.  
-Il est à noté qu'il est possible de télécharger des [templates](https://adminlte.io/blog/django-website-templates/) déjà existants, que l'on peut modifier suivant vos envies et besoins.  
+Il est à noter qu'il est possible de télécharger des [templates](https://adminlte.io/blog/django-website-templates/) déjà existants, que l'on peut modifier suivant vos envies et besoins.  
 
 * <b>Back-end : </b>  
 Le site sera réalisé à l'aide du <b>Framework Django</b>, la partie base de données sera écrite en <b>SQL</b>.
