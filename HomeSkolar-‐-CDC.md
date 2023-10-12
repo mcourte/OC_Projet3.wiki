@@ -6,7 +6,7 @@ L'association HomeSkolar a pour but de mettre en relation des élèves en diffic
 Le site web aura deux types d'utilisateurs différents : les <b>élèves</b> et les <b>bénévoles</b>. Le site web doit permettre de mettre en place 4 fonctions principales : 
 
 * <b>L'authentification</b>  
-Les utilisateurs doivent pouvoir créer un compte en tant qu'élève ou tuteur. 
+Les utilisateurs doivent pouvoir créer un compte en tant qu'élève ou tuteur. Lorsqu'un élève créé un compte, un tuteur doit lui être attribué.
 Ils doivent pouvoir changer leur mot de passe et leurs informations personnelles.
 
 * <b>La communication</b>    
@@ -44,7 +44,7 @@ Fonction à utiliser : `django.db.models.Model`
 Il est très facile de créer des comptes utilisateurs avec Django. Django permet également de donner des Permissions et Autorisations différentes suivant les types d'utilisateurs, ce qui nous permettra de donner facilement des droits et accès différents aux Élèves et aux Tuteurs. Chaque utilisateur doit pouvoir mettre à jour ses informations personnelles facilement et quand il le souhaite.
 Le système d'authentification de Django intègre également la possibilité aux utilisateurs de changer de mot de passe.  
 Fonction à utiliser : `django.contrib.auth`  
-![authentification](https://github.com/mcourte/OC_Projet3/assets/127736499/6776dd98-9896-49a6-90d9-166343dd7612)
+![authentification](https://github.com/mcourte/OC_Projet3/assets/127736499/360b361b-2f4d-473c-a14c-c8db41c8d733)
 
 
    * <b>Communication / Système de messagerie :</b>  
