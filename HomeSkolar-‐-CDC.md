@@ -41,6 +41,7 @@ Fonction à utiliser : `django.db.models.Model`
    * <b>Authentification :</b>  
 Il est très facile de créer des comptes utilisateurs avec Django. Django permet également de donner des Permissions et Autorisations différentes suivant les types d'utilisateurs, ce qui nous permettra de donner facilement des droits et accès différents aux Élèves et aux Tuteurs. Chaque utilisateur doit pouvoir mettre à jour ses informations personnelles facilement et quand il le souhaite.
 Le système d'authentification de Django intègre également la possibilité aux utilisateurs de changer de mot de passe.  
+Attribution tuteur : manque d'infos ! Hasard? ville ? un tuteur peut-il avoir plusieurs élèves?
 Fonction à utiliser : `django.contrib.auth`  
 
        - Nom  
