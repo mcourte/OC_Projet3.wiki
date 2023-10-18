@@ -30,12 +30,12 @@ Le site sera réalisé à l'aide du <b>Framework Django</b>, c'est un un framewo
 Ce framework, en libre-accès est très complet et facilite le codage.   
 
 * <b>Front-end </b>  
-Pour générer les pages HTMLdu site de HomeSkolar, nous utiliserons <u>Django Templates</u>.  
-Il est à noter qu'il est possible de télécharger des [templates](https://adminlte.io/blog/django-website-templates/) déjà existants, que l'on peut modifier suivant vos envies et besoins.     
+Pour générer les pages HTMLdu site de HomeSkolar, nous utiliserons <u>[Django Bootstrap](https://data-flair.training/blogs/django-bootstrap/)</u>.  
+Il est également à noter qu'il est possible de télécharger des [templates](https://adminlte.io/blog/django-website-templates/) déjà existants, que l'on peut modifier suivant vos envies et besoins.     
 
 * <b>Back-end : </b>  
-Le site sera réalisé à l'aide du <b>Framework Django</b>, la partie base de données sera écrite en <b>SQL</b>.
-Django permet la gestion et le routage des URL ainsi que le traitement des requêtes HTTP. Django permet d'organiser et de nommer les URL comme on le souhaite, ils devront être nommer de manière simple et claire, afin de faciliter leurs compréhension et utilisation. Les bases de données seront créer et gérer par les modèles de données Django.  
+Le site sera réalisé à l'aide du <b>Framework Django</b>, la partie base de données sera écrite avec <b>MySQL</b>.
+Django permet la gestion et le routage des URL ainsi que le traitement des requêtes HTTP (Django Url Dispatcher) . Django permet d'organiser et de nommer les URL comme on le souhaite, ils devront être nommer de manière simple et claire, afin de faciliter leurs compréhension et utilisation. Les bases de données seront créer et gérer par les modèles de données Django (Django ORM).
 Fonction à utiliser : `django.db.models.Model`   
 
    * <b>Authentification :</b>  
